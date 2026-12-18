@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bwu3bum31sbou"]
+
+[ext_resource type="Texture2D" uid="uid://dpy63he146aga" path="res://icon.svg" id="1_rupst"]
+
+[node name="Node2D" type="Node2D" unique_id=2039408144]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=541147620]
+position = Vector2(222.65625, 160.2316)
+scale = Vector2(4.1660156, 3.630138)
+texture = ExtResource("1_rupst")
