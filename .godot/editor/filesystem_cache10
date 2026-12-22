@@ -1,7 +1,11 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797587334
-a.svg::CompressedTexture2D::1866098167135770329::1797587334::1797587334::1::::<><><>0<>0<>6fc13ef4e6e6ebb2a8110f1b9a2aab6c<>res://.godot/imported/a.svg-dae3455550296eade279d77b1a02abd6.ctex::
+::res://::1797655652
 icon.svg::CompressedTexture2D::8263572375816283092::1797516637::1797516794::1::::<><><>0<>0<>970ac90252b17d43dcb2c297851e6426<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-playground.tscn::PackedScene::3973565730714676516::1797586974::0::1::::<><><>0<>0<><>::uid://dpy63he146aga::::res://icon.svg
-::res://lilxavier/::1797587265
-README.md::TextFile::-1::1797587265::0::1::::<><><>0<>0<><>::
+playground.tscn::PackedScene::3973565730714676516::1797605836::0::1::::<><><>0<>0<><>::uid://deikdp0cg5cdh::::res://player/player.tscn
+::res://player/::1797604990
+player.tscn::PackedScene::7457145801543723205::1797604990::0::1::::<><><>0<>0<><>::uid://c44l1g6gtbt1l::::res://player/scripts/player.gd
+::res://player/audio/::1797603595
+::res://player/scripts/::1797605514
+player.gd::GDScript::6868899468645936003::1797605514::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
+::res://player/sprites/::1797603578
+::res://player/states/::1797604280
